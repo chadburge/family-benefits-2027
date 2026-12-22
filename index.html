@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 family benefits comparison</title>
+<meta name="claude:search" content="An interactive comparison of two employers' 2027 health, dental and vision benefits for a family of three. Adjust medical visits, prescriptions, a major medical event, a teen's dental implant work, spouse premiums and tax rate to see each strategy's net yearly cost. Includes a what-if curve of cost versus medical bills, a dental coverage side-by-side and a pre-enrollment checklist. A benefits decision calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5a66,#9dbcc8);
+--card:light-dark(#ffffff,#0b3242);--line:light-dark(#b9d7e2,#1f4a5b);--acc:light-dark(#d81b66,#ff2e7e);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);
+--good:light-dark(#00704a,#3fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alt{background:var(--card)}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.6vw,50px);max-width:22ch}
+h2{font-size:clamp(24px,3vw,34px)}
+h3{font-size:19px;margin-top:1.2em}
+p{max-width:70ch}
+.mut{color:var(--mut)}
+small,.sm{font-size:13.5px}
+nav.scroll{position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgb(0 0 0/.18);display:flex;gap:18px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--ink);font-size:14px}
+nav.scroll a{color:var(--bg);text-decoration:none;white-space:nowrap;flex:none}
+nav.scroll a:hover,nav.scroll a.on{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:22px}
+.fig b{display:block;font:600 clamp(26px,3.2vw,36px)/1.1 "Space Grotesk",sans-serif}
+.fig span{font-size:13.5px;color:var(--mut)}
+.fig.hot b{color:var(--acc)}
+.bars{background:var(--card);border-radius:14px;padding:22px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:14px 0}
+.bar .lb{font-weight:600;font-size:15px;line-height:1.25}
+.bar .lb small{display:block;font-weight:400;color:var(--mut)}
+.track{position:relative;height:38px}
+.track i{position:absolute;top:0;bottom:0;border-radius:0 4px 4px 0}
+.track i.neg{border-radius:4px 0 0 4px}
+.track em{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-weight:600;font-size:15px;white-space:nowrap}
+.zero{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--mut)}
+.best{display:inline-block;background:var(--acc);color:#fff;border-radius:99px;padding:1px 9px;font-size:12.5px;font-weight:600;margin-left:6px;vertical-align:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:14px 16px 16px;margin:0;background:var(--card)}
+legend{font:600 17px "Space Grotesk",sans-serif;padding:0 6px}
+label.f{display:grid;grid-template-columns:minmax(0,1fr) 7.2em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+label.f small{display:block;color:var(--mut)}
+#planTbls td{text-align:left}
+input[type=number],select{font:16px Inter,sans-serif;width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+select{width:auto;max-width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label.ck{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc);flex:none}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+button{font:500 15px Inter,sans-serif;min-height:44px;padding:8px 14px;border-radius:99px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;border-bottom:2px solid var(--ink)}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:0}
+.scroll{overflow-x:auto}
+.wrap{background:var(--card);border-radius:14px;padding:16px}
+.key{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+#chart{display:block;width:100%;height:340px;touch-action:none}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 11px;border-radius:8px;font-size:13.5px;line-height:1.45;display:none;white-space:nowrap;z-index:2}
+#tip b{font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:6px 0 10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.dbar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 12px;align-items:center;margin:8px 0;font-size:14.5px}
+.dbar .t{height:26px;position:relative;background:light-dark(#eef7fa,#082a37);border-radius:4px}
+.dbar .t i{position:absolute;inset:0 auto 0 0;background:var(--s1);border-radius:0 4px 4px 0}
+.dbar .t em{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:600;font-size:13.5px;color:var(--ink)}
+.dbar.sel .t i{background:var(--acc)}
+.yes{color:var(--good);font-weight:600}.no{color:var(--acc);font-weight:600}
+ol.chk li,ul.pl li{margin:.45em 0;max-width:75ch}
+.rc{border:1px solid var(--line);border-radius:12px;padding:14px 18px 10px;background:var(--bg)}.rc h3{margin:0 0 6px;font-size:18px}.rc ol{margin:0;padding-left:20px}.rc li{margin:.4em 0}.rc .who{font-size:13.5px;color:var(--mut);margin:0 0 4px}.lead{font-size:18px;max-width:70ch}
+.call{border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:18px 0}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,1fr)}.dbar{grid-template-columns:minmax(0,1fr)}label.f{grid-template-columns:minmax(0,1fr) 6.2em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll" aria-label="Sections">
+<a href="#plan">Recommendation</a><a href="#result">Result</a><a href="#inputs">What-if inputs</a><a href="#curve">If bills climb</a><a href="#dental">Dental and implants</a><a href="#taxes">Cut taxes</a><a href="#plans">Plan details</a><a href="#verify">Before you enroll</a>
+</nav>
+
+<section class="band alt" id="plan">
+<div class="in">
+<h1 style="font-size:clamp(28px,4vw,44px)">Recommendation: switch the family to Husband’s Work Option 2 (HSA)</h1>
+<p class="lead">It saves about <b>$3,600</b> in 2027 versus staying on Wife’s plan ($3,360 net vs $6,980), and about $3,100 in a year with a big hospital bill. Here's exactly what to do.</p>
+<p class="call" style="margin:12px 0 0"><b>Two employers, two sets of plans.</b> <b>Husband’s Work</b> is the husband’s employer. <b>Wife’s Work</b> is the wife’s employer. Both offer Cigna medical in 2027, so every step below names the employer and the person.</p>
+<div class="grid" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))">
+<div class="rc"><h3>1. Husband, at Husband’s Work</h3><p class="who">In Husband’s Work’s benefits portal by Monday, December 28 (the benefits coordinator’s deadline)</p><ol>
+<li><b>Husband’s Work Medical: elect Option 2 (4000 HSA), Employee + Family</b>, covering Husband, Wife and Daughter. $0.</li>
+<li><b>Husband’s Work Dental: elect Delta Dental PPO, Employee + Family.</b> $0.</li>
+<li><b>Husband’s Work Vision: elect DeltaVision, Employee + Family.</b> $0.</li>
+<li><b>Husband’s Work HSA: Husband contributes $200 a paycheck ($4,800)</b> from his Husband’s Work pay. Husband’s Work adds $175 a paycheck ($4,200), for the full $9,000 family limit.</li>
+<li><b>Husband opens his Optum Bank HSA account</b> (Husband’s Work’s HSA bank) now, before any 2027 dental visit.</li>
+<li>For 2027, <b>don't waive Husband’s Work medical</b>, so no $1,000/month opt-out. December 2026 only: Husband stays on Wife’s Work plan and gets Husband’s Work’s $500 opt-out. Confirm with the benefits coordinator.</li>
+</ol></div>
+<div class="rc"><h3>2. Wife, at Wife’s Work</h3><p class="who">This week through Wife’s Work HR, effective January 1. Husband’s new job is the qualifying event.</p><ol>
+<li><b>Wife’s Work PPO Medical (Cigna): drop it</b> for all three of us. Saves $523.95 a paycheck.</li>
+<li><b>Wife’s Work Vision: drop it</b> for all three of us. Saves $10.88 a paycheck.</li>
+<li><b>Wife’s Work Medical FSA ($3,500 for 2027): cancel it.</b> It would block Husband’s Work HSA for all of 2027.</li>
+<li><b>Wife’s Work Limited Purpose FSA: elect $3,500</b> ($145.84 a paycheck). It's dental and vision only, so it works alongside Husband’s HSA.</li>
+<li><b>Wife’s Work Enhanced Dental: drop it</b>, unless an Employee + Child tier (Wife and Daughter) costs under about $135 a month. The family tier ($167.66 a month) isn't worth it.</li>
+<li>Keep the Wife’s Work 401(k), life and disability as they are.</li>
+</ol></div>
+<div class="rc"><h3>3. Wife’s Work 2026 Medical FSA: spend it to $0</h3><p class="who">By December 31, on care received in 2026</p><ol>
+<li>Use it for anything the dentist <b>actually performs</b> next week (each service has its own procedure code and a 2026 date), glasses or contacts bought by December 31, prescriptions, and any 2026 bills not yet claimed, including Daughter’s earlier treatment.</li>
+<li><b>Don't prepay crowns</b> or split the crown fee into 2026 "lab work". The FSA counts the day Daughter receives the care, which for crowns is the day they're seated.</li>
+<li>Ask <b>Wife’s Work’s FSA administrator</b> whether the plan has a grace period or a carryover. Put any carryover in Wife’s Work Limited Purpose FSA, or decline it. With a grace period, a balance left on December 31 blocks Husband’s Work HSA for January through March.</li>
+</ol></div>
+<div class="rc"><h3>4. Paying for Daughter’s crowns in 2027</h3><p class="who">Expected out-of-pocket: about $9,000</p><ol>
+<li>Crowns $7,000 ($9,000 minus Husband’s Work Delta Dental's $2,000 maximum), medical about $1,920, vision $80.</li>
+<li>Pay the dentist. Reimburse first from <b>Wife’s Work Limited Purpose FSA</b> (all $3,500 available January 1), then from <b>Husband’s Work HSA</b> at Optum Bank as deposits build.</li>
+<li>Husband’s HSA pays $5,500: Husband’s Work’s $4,200 plus $1,300 of Husband’s. The other <b>$3,500 Husband puts in stays for 2028</b>. About $2,490 in tax saved overall.</li>
+<li>Where possible, schedule partials or more grafts in <b>2028</b> for a fresh $2,000 Husband’s Work Delta Dental maximum.</li>
+</ol></div>
+</div>
+<p class="sm mut" style="margin-top:14px">Figures use Wife’s Work 2027 confirmation ($618.66 a paycheck in premiums), a 30% tax rate and the default inputs below. Still to confirm: Husband’s Work Delta Dental's treatment of the crowns (missing tooth clause, network), Husband’s full HSA limit with January 1 coverage, and the Wife’s Work FSA's year-end rules.</p>
+</div>
+</section>
+
+<section class="band" id="result">
+<div class="in hero">
+<div>
+<h1 id="headline">Working out the cheapest strategy…</h1>
+<p id="sub" class="mut"></p>
+<div class="figs">
+<div class="fig hot"><b id="fBreak">–</b><span>Wife’s Work premium that makes both<br>choices cost the same (hers: $1,237)</span></div>
+<div class="fig"><b id="fDent">–</b><span>Daughter's implant work,<br>your share (whole treatment)</span></div>
+<div class="fig"><b>$12,000</b><span>Husband’s Work cash if you waive<br>its medical ($1,000/mo, taxable)</span></div>
+</div>
+</div>
+<div class="bars">
+<h3 style="margin-top:0">Net 2027 cost to your family, after tax</h3>
+<p class="sm mut" style="margin:0">Premiums + out-of-pocket − HSA deposit − tax savings − cash opt-out. Lower is better.</p>
+<div id="bars"></div>
+<p class="sm mut" style="margin:6px 0 0">Uses her actual 2027 premiums: $618.66 a paycheck for medical, dental and vision. Her $145.84 FSA deduction is savings, not premium. Staying keeps Wife’s Work dental and vision too. Switching uses Husband’s Work’s free dental and vision. The yellow bar also keeps Wife’s Work dental for Daughter as a second plan, at the dental-only premium you enter below.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="inputs">
+<div class="in">
+<h2>Change the what-ifs</h2>
+<p class="mut">Every number updates the totals above and the breakdown below. Your entries stay in this browser.</p>
+<div class="presets" role="group" aria-label="Medical presets">
+<button data-p="healthy">Healthy year</button><button data-p="busy">Busy year</button><button data-p="surgery">Outpatient surgery</button><button data-p="hospital">Hospital stay</button><button data-p="worst">Worst case</button>
+</div>
+<div class="grid">
+<fieldset><legend>Medical use, whole family</legend>
+<label class="f"><span>Sick or follow-up doctor visits</span><input type="number" id="pcp" min="0" value="4"></label>
+<label class="f"><span>Specialist visits</span><input type="number" id="spec" min="0" value="2"></label>
+<label class="f"><span>Counseling or therapy visits</span><input type="number" id="mh" min="0" value="0"></label>
+<label class="f"><span>Urgent care visits</span><input type="number" id="urg" min="0" value="1"></label>
+<label class="f"><span>Emergency room visits</span><input type="number" id="er" min="0" value="0"></label>
+<label class="f"><span>Generic prescription fills<small>30-day fills per year</small></span><input type="number" id="rxg" min="0" value="6"></label>
+<label class="f"><span>Brand-name fills</span><input type="number" id="rxb" min="0" value="0"></label>
+<label class="f"><span>Labs and imaging<small>total billed, $</small></span><input type="number" id="lab" min="0" step="50" value="300"></label>
+<label class="f"><span>One big medical event<small>surgery or hospital bill for one person, $</small></span><input type="number" id="maj" min="0" step="1000" value="0"></label>
+<p class="sm mut" style="margin:6px 0 0">Annual checkups and screenings are free on every plan, so they're left out.</p>
+</fieldset>
+
+<fieldset><legend>Daughter's dental work</legend>
+<label class="f"><span>Crowns on implants<small>billed, $</small></span><input type="number" id="dCrown" min="0" step="500" value="9000"></label>
+<label class="f"><span>Implant placement surgery<small>billed, $</small></span><input type="number" id="dSurg" min="0" step="500" value="0"></label>
+<label class="f"><span>Bone or gum grafting<small>billed, $</small></span><input type="number" id="dGraft" min="0" step="500" value="0"></label>
+<label class="f"><span>Bridges, dentures or partials<small>billed, $</small></span><input type="number" id="dPros" min="0" step="500" value="0"></label>
+<label class="f"><span>Setup to detail<small>in the dental section below</small></span><select id="dSetup"><option value="delta" selected>Husband’s Work Delta only</option><option value="cigna">Wife’s Work Cigna only</option><option value="both">Both: Husband’s Work Delta + Wife’s Work Cigna</option></select></label>
+<label class="f"><span>Primary plan for daughter<small>parent with the earlier birthday</small></span><select id="dPrim"><option value="delta">Husband’s Work Delta</option><option value="cigna">Wife’s Work Cigna</option></select></label>
+<label class="ck"><input type="checkbox" id="dSplit"> Split the work across 2027 and 2028</label>
+<label class="ck"><input type="checkbox" id="dLate"> Wife’s Work Cigna dental's first-year 50% cut applies</label>
+<label class="f"><span>Other fillings or repairs<small>whole family, billed $</small></span><input type="number" id="dBasic" min="0" step="100" value="0"></label>
+</fieldset>
+
+<fieldset><legend>Premiums, vision and taxes</legend>
+<label class="f"><span>Wife’s Work premiums, all benefits<small>family, $ per month: ($523.95 + $83.83 + $10.88) × 2</small></span><input type="number" id="wmed" min="0" step="10" value="1237"></label>
+<label class="f"><span>Wife’s Work dental premium<small>if you switch. Her family tier is $167.66 ($83.83 × 2). Ask about employee + child. $ per month</small></span><input type="number" id="wden" min="0" step="5" value="168"></label>
+<label class="f"><span>Your tax rate<small>federal + state + payroll, %</small></span><input type="number" id="tax" min="0" max="60" value="30"></label>
+<label class="f"><span>People buying glasses</span><input type="number" id="gl" min="0" max="3" value="2"></label>
+<label class="f"><span>Frame price each, $</span><input type="number" id="fr" min="0" step="10" value="200"></label>
+<p class="sm mut" style="margin:6px 0 0">Her $1,237 is $1,047.90 medical, $167.66 dental and $21.76 vision a month, from her 2027 elections. Her $3,500 health FSA isn't a premium, so it's left out. The yellow bar keeps Wife’s Work dental for Daughter: enter a cheaper employee + child price if Wife’s Work has one. Premiums are treated as pre-tax.</p>
+</fieldset>
+
+<fieldset><legend>2026 head start (by Dec 31)</legend>
+<label class="f"><span>Care she receives by Dec 31, 2026<small>billed $, separately coded services only</small></span><input type="number" id="d26" min="0" step="250" value="0"></label>
+<label class="f"><span>Daughter’s 2026 max left<small>on Wife’s Work Cigna dental, $</small></span><input type="number" id="d26max" min="0" step="100" value="0"></label>
+<label class="f"><span>Wife’s Work 2026 FSA<small>still unspent, $</small></span><input type="number" id="fsa26" min="0" step="50" value="0"></label>
+<p class="sm mut" style="margin:6px 0 0">Only care Daughter receives in 2026 counts, such as an exam, scans, an abutment, or a crown seated by December 31. Lab work on crowns seated in 2027 counts in 2027. That 2026 care comes off the 2027 crown bill. Any 2026 dental benefit left pays first, then Wife’s Work 2026 FSA. The result is under "Dental and implants". The 2027 totals above leave 2026 out.</p>
+</fieldset>
+</div>
+
+<h3>Where each total comes from</h3>
+<div class="scroll wrap"><table class="stack" id="brk"></table></div>
+<p class="sm mut">Medical costs use typical in-network prices you can change under "Price assumptions" at the bottom. The tax-savings row is what you save by paying out-of-pocket costs from the HSA (up to $4,800 more on top of Husband’s Work’s $4,200) or a health FSA (up to $3,500).</p>
+</div>
+</section>
+
+<section class="band" id="curve">
+<div class="in">
+<h2>If one of you has a big medical bill</h2>
+<p class="mut">Net 2027 cost as one person's surgery or hospital bill grows, with your other inputs held the same. Every plan levels off once that person reaches their out-of-pocket limit: $4,000 on either Husband’s Work plan, $3,000 on Wife’s Work plan. The HSA plan's line sits lower because of the $4,200 deposit.</p>
+<div class="legend" id="leg"></div>
+<div class="wrap" style="position:relative"><svg id="chart" role="img" aria-label="Line chart of net cost against size of one medical bill for four strategies"></svg><div id="tip"></div></div>
+<details><summary>Show these numbers as a table</summary><div class="scroll"><table id="curveTbl"></table></div></details>
+</div>
+</section>
+
+<section class="band alt" id="dental">
+<div class="in">
+<h2>Both dental plans help with implant crowns, but each pays at most $2,000 a year</h2>
+<div class="two">
+<div>
+<p>Neither plan treats implant crowns as "elective" in these summaries. Husband’s Work’s Delta Dental says <b>implants covered: yes</b> at 50% after the $50 deductible. Wife’s Work Cigna dental plan covers <b>prosthesis over implants</b> (the crown) at 50% but <b>excludes the implant surgery itself</b>. The catch is the yearly limit: 50% of $9,000 is $4,500, and each plan stops at $2,000.</p>
+<p>Two moves raise what insurance pays:</p>
+<ul class="pl">
+<li><b>Keep her on both plans.</b> The second plan pays what's left, up to its own $2,000, so up to about $4,000 a year in total. Husband’s Work dental is $0, so this costs only Wife’s Work dental premium.</li>
+<li><b>Start in 2026 if you can.</b> Care Daughter receives by December 31 uses this year's benefits and Wife’s Work 2026 FSA, and comes off the 2027 bill. Both count by the date she receives the care. For crowns that's the seat date, not when the lab makes them or when you pay.</li>
+<li><b>Split the work over two calendar years</b> (say, December 2027 and January 2028). Both limits reset January 1. With two plans that's up to about $8,000 over the treatment.</li>
+<li><b>Pay your share from the HSA or an FSA</b> to take your tax rate off what's left.</li>
+</ul>
+<p><b>Bone and gum grafting</b> is cheaper through Delta (you pay 20%, as periodontics) than Wife’s Work Cigna dental (50%, as major periodontics). <b>Bridges and dentures</b> are 50% on both. <b>Medical insurance won't help with the implant work.</b> Husband’s Work’s medical plan document excludes "dental implants, bone grafts, and other implant-related procedures" and dental care "required to treat the effects of a medical condition", which covers damage from cancer treatment. Wife’s Work Cigna medical plan excludes "dental treatments and implants". So the dental plans are the only route.</p>
+<h3>Why Wife’s Work Cigna dental may have said no</h3>
+<p>Her teeth are back teeth, and Wife’s Work Cigna dental summary has three rules that hit implant crowns on molars:</p>
+<ul class="pl">
+<li><b>No tooth-colored molar crowns.</b> Crowns on implants are paid "based on the amount payable for non-precious metals. No porcelain or white/tooth colored material on molar crowns." Porcelain or zirconia on molars can be treated as cosmetic. Then Wife’s Work’s Cigna dental pays the metal-crown rate or nothing.</li>
+<li><b>Implant surgery is excluded</b> ("surgical implant of any type"), so a bill that bundles surgery with crowns can come back denied.</li>
+<li><b>Missing-tooth rule:</b> teeth missing before coverage began get half benefits for the first 12 months.</li>
+</ul>
+<p>The summary is for the 2027 "Buy-Up" plan. If you're on a base plan now, or 2026 was different, the current rules may be stricter. The denial letter will say which rule applied.</p>
+<h3>Paying the periodontist first, then filing</h3>
+<p>That works with either plan. The percentage and the $2,000 limit are the same. Here's what changes:</p>
+<ul class="pl">
+<li><b>If the periodontist is out of network,</b> the plan pays its own allowed amount: Wife’s Work’s Cigna dental uses the 90th percentile of local charges, and Delta uses its PPO or Premier fee. You owe everything above that, and the check comes to you.</li>
+<li><b>The $2,000 limit dominates.</b> On a $9,000 job each plan pays at most $2,000, in or out of network, so you get about the same back. In network, the price itself is often lower.</li>
+<li><b>With two plans,</b> file with the primary plan first, then send the secondary plan the claim with the primary's explanation of benefits.</li>
+<li><b>Get a pre-treatment estimate first</b> with x-rays and a note on her childhood cancer treatment. That way you know what's covered before you pay $9,000.</li>
+</ul>
+<p class="call"><b>Biggest unknown:</b> her back teeth have been missing since age 2. Many dental plans have a "missing tooth clause" that won't pay to replace teeth lost before coverage began. Wife’s Work Cigna dental says it pays half for the first 12 months, then full benefits. The Husband’s Work guide doesn't mention one. Ask Delta Dental before you count on it.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Her share of the implant work, for each setup</h3>
+<p class="sm mut" style="margin:0 0 6px">Whole treatment, before tax savings and premiums. Your current choice is highlighted.</p>
+<div id="dbars"></div>
+<div class="scroll" style="margin-top:18px"><table id="dTbl"></table></div>
+<h3>2026 head start</h3>
+<div class="scroll"><table id="h26"></table></div>
+<p class="sm mut" id="h26n" style="margin-top:6px"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="taxes">
+<div class="in">
+<h2>Pay the implant work with pre-tax money</h2>
+<div class="two">
+<div>
+<p><b>Yes, you can add your own money to the HSA.</b> The 2027 family limit is $9,000. Husband’s Work’s $4,200 counts toward it, so you can add up to <b>$4,800</b> from your paycheck. Every dollar you put in and spend on the dentist skips income tax, so the implant work effectively costs 20–35% less. You can change your contribution any time during the year.</p>
+<h3>More ways to cut taxes and out-of-pocket</h3>
+<ol class="chk">
+<li><b>Contribute through Husband’s Work payroll, not by deposit.</b> Payroll contributions skip federal and Colorado income tax and also Social Security and Medicare tax (7.65% up to the Social Security wage base, 1.45% above it). A deposit you make yourself is still deductible on your return but doesn't save payroll tax. If you fall short, you can still contribute for 2027 until April 15, 2028.</li>
+<li><b>Pay first, reimburse yourself later.</b> Any expense after Husband’s Work HSA account at Optum Bank is open qualifies, and there's no deadline to reimburse yourself. Pay the dentist (a rewards card is fine), keep the receipt, and repay yourself as deposits build. Opening the account before the first appointment is what matters.</li>
+<li><b>Use Wife’s Work Limited Purpose FSA: $3,500.</b> Wife’s Work offers one (Wife declined it in favor of the regular Medical FSA). It covers dental and vision only, so it works alongside Husband’s Work HSA, and the whole $3,500 is available on January 1, right when the crown bill comes. The crowns alone guarantee you'll spend it.</li>
+<li><b>Cancel Wife’s regular Wife’s Work Medical FSA for 2027.</b> Her $3,500 election would block Husband’s Work HSA for all of 2027. So would Wife’s Work 2026 FSA money carried into 2027 or a grace period running into 2027. Swap it for the Wife’s Work Limited Purpose FSA, and spend her 2026 Wife’s Work FSA to $0 by December 31.</li>
+<li><b>Keep your daughter as your tax dependent.</b> HSA money is tax-free only for you, Wife and your tax dependents. At 18 she generally qualifies if she lives with you or is a full-time student under 24.</li>
+<li><b>Use the two dental levers.</b> Keeping Daughter on Wife’s Work dental as a second plan (if it costs less than the break-even) and splitting work across calendar years cut the bill itself. Tax savings only apply to what's left.</li>
+<li><b>If you can, leave the HSA invested</b> and pay out of pocket. Growth is tax-free, and old receipts can be reimbursed years later.</li>
+<li><b>Don't count on the medical-expense deduction.</b> Only costs above 7.5% of your income count, and only if you itemize.</li>
+</ol>
+</div>
+<div>
+<div class="bars">
+<h3 style="margin-top:0">Your 2027 numbers</h3>
+<p class="sm mut" style="margin:0" id="taxWho"></p>
+<div class="figs" style="margin-top:14px">
+<div class="fig"><b id="tOop">–</b><span>Expected out-of-pocket:<br>medical, dental and vision</span></div>
+<div class="fig"><b id="tOwn">–</b><span>Put in from your paycheck<br>to cover it (max $4,800)</span></div>
+<div class="fig hot"><b id="tSave">–</b><span>Tax you save on that<br>at your tax rate</span></div>
+</div>
+<p class="sm mut" id="taxNote" style="margin:16px 0 0"></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="plans">
+<div class="in">
+<h2>Plan details side by side</h2>
+<p class="mut">In-network costs from the 2027 Husband’s Work benefits guide and Wife’s Work 2027 Cigna summaries. Her premiums and vision plan weren't in the files.</p>
+<p class="call"><b>Insurer confirmed:</b> Husband’s Work’s 2027 benefits presentation says medical moves to Cigna Open Access Plus on January 1, and Delta Dental and VSP vision stay. The UnitedHealthcare documents describe the 2026 plans. Their implant and dental exclusions are a fair guide, but the 2027 Cigna plan document is the one that will apply.</p>
+<div id="planTbls"></div>
+<h3>Vision: Husband’s Work DeltaVision, $0 premium</h3>
+<p>Uses the VSP Choice network: $10 eye exam, $25 for lenses and frames, frames up to $220 or contacts up to $175, each once every 12 months. Single, bifocal and trifocal lenses are covered in full. Because you can enroll in Husband’s Work dental and vision whichever medical plan you pick, vision is the same in every strategy here.</p>
+</div>
+</section>
+
+<section class="band" id="verify">
+<div class="in">
+<h2>What to do before you enroll</h2>
+<div class="two">
+<div>
+<h3 style="margin-top:0">Recommendation</h3>
+<p id="rec"></p>
+<p>In every case, Husband enrolls the family in <b>Husband’s Work Delta Dental and DeltaVision</b>. They're free, and Delta covers implant surgery, which Wife’s Work Cigna dental excludes. Keep Daughter on Wife’s Work dental too only if it costs less than <b id="keepAt2">about $135</b> a month. That's the point where the second plan's extra payments cover its premium.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Check these first</h3>
+<ol class="chk">
+<li><b>Husband, at Husband’s Work: enroll by Monday, December 28.</b> That's when the benefits coordinator sends Husband’s Work’s enrollment to the new carriers. Elections carry through December 31, 2027 unless you have a qualifying life event.</li>
+<li><b>Husband, at Husband’s Work: open the Optum Bank HSA account now.</b> Husband’s Work’s $175 per paycheck can't be deposited until it exists. With Husband’s Work coverage starting January 1, Husband should get the full $9,000 family limit. Confirm with the benefits coordinator.</li>
+<li><b>Wife, at Wife’s Work: switch her 2027 Medical FSA to the Limited Purpose FSA, and drop Wife’s Work medical and vision</b> for January 1. Her $3,500 general-purpose Medical FSA would disqualify Husband’s Work HSA for all of 2027. Husband’s new job is the qualifying event, so ask Wife’s Work HR this week.</li>
+<li><b>Wife, at Wife’s Work: price dental-only coverage for Daughter.</b> Ask whether there's an Employee + Child tier, and compare it with the break-even in the recommendation. The family tier is $167.66 a month.</li>
+<li><b>Wife’s Work 2026 FSA: use it before it's gone.</b> At next week's visit, ask the dentist which services, by procedure code, will be performed and dated by December 31, and when the crowns will be seated. Pay for 2026 services from Wife’s Work 2026 FSA and spend any balance left to $0 ($3,400 was elected). Ask Wife’s Work’s FSA administrator about a grace period or carryover.</li>
+<li><b>Husband, at Husband’s Work: ask the benefits coordinator whether Husband’s Work Delta Dental can start with the December 21 hire date.</b> That would add a second 2026 dental plan for any December work, and confirm Husband’s Work’s $500 December opt-out (and what proof of Wife’s Work coverage is needed).</li>
+<li><b>Ask Husband’s Work Delta Dental about a missing tooth clause</b>, whether it pays tooth-colored crowns on back teeth at full rate, and whether the dentist is in its PPO or Premier network.</li>
+<li><b>Get the denial letter or estimate from Wife’s Work Cigna dental</b> to see the actual reason code.</li>
+<li><b>Get pre-treatment estimates</b> from Husband’s Work Delta Dental (and from Wife’s Work Cigna dental, if you keep it) for the implant crowns. In-network fees are often below the quote.</li>
+</ol>
+</div>
+</div>
+<details><summary>Price assumptions (in-network billed amounts)</summary>
+<div class="grid" style="margin-top:10px">
+<fieldset><legend>Per visit or fill</legend>
+<label class="f"><span>Doctor visit, $</span><input type="number" id="uPcp" min="0" value="180"></label>
+<label class="f"><span>Specialist visit, $</span><input type="number" id="uSpec" min="0" value="280"></label>
+<label class="f"><span>Therapy visit, $</span><input type="number" id="uMh" min="0" value="160"></label>
+<label class="f"><span>Urgent care visit, $</span><input type="number" id="uUrg" min="0" value="220"></label>
+<label class="f"><span>Emergency room visit, $</span><input type="number" id="uEr" min="0" value="2800"></label>
+<label class="f"><span>Generic fill, $</span><input type="number" id="uRxg" min="0" value="20"></label>
+<label class="f"><span>Brand fill, $</span><input type="number" id="uRxb" min="0" value="450"></label>
+<label class="f"><span>Preventive dental per person, $</span><input type="number" id="uPrev" min="0" value="350"></label>
+</fieldset>
+<div class="sm mut">
+<p>These are typical prices, not quotes. On the HSA plan you pay the full price until the deductible, so higher prices favor Option 1 and Wife’s Work copay plan for routine care.</p>
+<p>Other simplifications: routine visits are spread across the three of you, and the big event lands on one person. Copays count toward out-of-pocket limits. Delta preventive care is shown at 0% (the guide says 0–10%). The FSA is assumed open to you even if you waive Husband’s Work medical. Specialty drugs, out-of-network care and the Wife’s Work Cigna $250 pre-authorization penalty are left out.</p>
+</div>
+</div>
+</details>
+</div>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const money=v=>(v<0?'−$':'$')+Math.round(Math.abs(v)).toLocaleString('en-US');
+const IDS=['pcp','spec','mh','urg','er','rxg','rxb','lab','maj','dCrown','dSurg','dGraft','dPros','dSetup','dPrim','dSplit','dLate','dBasic','d26','d26max','fsa26','wmed','wden','tax','gl','fr','uPcp','uSpec','uMh','uUrg','uEr','uRxg','uRxb','uPrev'];
+const KEY='benefits-compare-2027-v6';
+
+const MED={
+ opt2:{n:'Husband’s Work Option 2 (HSA)',s:'$0 premium, $4,200 HSA deposit',c:'--s1',ded:[4000,8000],oop:[4000,8000],
+  r:{pcp:{p:0},spec:{p:0},mh:{p:0},urg:{p:0},er:{p:0},rxg:{p:0},rxb:{p:0},lab:{p:0},maj:{p:0}}},
+ opt1:{n:'Husband’s Work Option 1',s:'$0 premium, $500 deductible',c:'--s2',ded:[500,1000],oop:[4000,8000],
+  r:{pcp:{c:25},spec:{c:75},mh:{c:75},urg:{c:50},er:{p:.2},rxg:{c:10},rxb:{c:35},lab:{p:.2},maj:{p:.2}}},
+ wife:{n:"Stay on Wife’s Work plan",s:'plus $1,000/mo opt-out cash',c:'--s3',ded:[1000,3000],oop:[3000,9000],
+  r:{pcp:{c:25},spec:{c:50},mh:{c:50},urg:{c:50},er:{c:350},rxg:{c:10},rxb:{c:30},lab:{p:.2},maj:{p:.2}}}
+};
+MED.opt2k=Object.assign({},MED.opt2,{n:"Option 2 + keep Wife’s dental",s:"adds Wife’s Work dental for Daughter",c:'--s4'});
+const ORDER=['opt2','opt2k','opt1','wife'];
+const DEN={
+ delta:{n:'Husband’s Work Delta',max:2000,prevMax:false,r:{surg:.5,crown:.5,graft:.8,pros:.5}},
+ cigna:{n:"Wife’s Work Cigna",max:2000,prevMax:true,r:{surg:0,crown:.5,graft:.5,pros:.5}}
+};
+
+function read(){const o={};for(const id of IDS){const e=$(id);o[id]=e.type==='checkbox'?e.checked:e.tagName==='SELECT'?e.value:Math.max(0,+e.value||0)}return o}
+
+function claims(I,major){
+ const out=[];let w=0;
+ const add=(t,n,cost)=>{for(let k=0;k<n;k++)out.push({t,cost,w:(w++)%3})};
+ add('pcp',I.pcp,I.uPcp);add('spec',I.spec,I.uSpec);add('mh',I.mh,I.uMh);add('urg',I.urg,I.uUrg);
+ add('er',I.er,I.uEr);add('rxg',I.rxg,I.uRxg);add('rxb',I.rxb,I.uRxb);
+ if(I.lab)for(let k=0;k<3;k++)out.push({t:'lab',cost:I.lab/3,w:k});
+ if(major)out.push({t:'maj',cost:major,w:0});
+ return out;
+}
+function medOOP(P,cl){
+ const id=[0,0,0],io=[0,0,0];let fd=0,fo=0,tot=0;
+ for(const k of cl){
+  const r=P.r[k.t],room=Math.max(0,Math.min(P.oop[0]-io[k.w],P.oop[1]-fo));
+  let pay,dd=0;
+  if(r.c!=null)pay=Math.min(r.c,k.cost);
+  else{dd=Math.min(k.cost,Math.max(0,Math.min(P.ded[0]-id[k.w],P.ded[1]-fd)));pay=dd+r.p*(k.cost-dd)}
+  pay=Math.min(pay,room);dd=Math.min(dd,pay);
+  id[k.w]+=dd;fd+=dd;io[k.w]+=pay;fo+=pay;tot+=pay;
+ }
+ return tot;
+}
+function denBen(D,amt,prev,late){
+ let ded=50,b=0;
+ for(const k in amt){const a=amt[k];let r=D.r[k];if(!a||!r)continue;if(late&&D===DEN.cigna)r*=.5;const d=Math.min(ded,a);ded-=d;b+=r*(a-d)}
+ return Math.min(b,Math.max(0,D.max-(D.prevMax?prev:0)));
+}
+function daughter(I,setup,split){
+ const full={surg:I.dSurg,crown:Math.max(0,I.dCrown-I.d26),graft:I.dGraft,pros:I.dPros};
+ const yrs=split?[.5,.5]:[1];
+ const res=yrs.map(f=>{
+  const amt={};let C=0;for(const k in full){amt[k]=full[k]*f;C+=amt[k]}
+  let paid;
+  if(setup==='both'){const p=I.dPrim,s=p==='delta'?'cigna':'delta';const b1=Math.min(C,denBen(DEN[p],amt,I.uPrev,I.dLate));paid=b1+Math.min(denBen(DEN[s],amt,I.uPrev,I.dLate),C-b1)}
+  else paid=Math.min(C,denBen(DEN[setup],amt,I.uPrev,I.dLate));
+  return {C,paid,oop:C-paid};
+ });
+ return {y1:res[0].oop,y2:res[1]?res[1].oop:0,total:res.reduce((s,r)=>s+r.oop,0),paid:res.reduce((s,r)=>s+r.paid,0),C:res.reduce((s,r)=>s+r.C,0)};
+}
+function head26(I){
+ const w=I.d26,ins=Math.min(Math.max(0,.5*(w-50)),I.d26max),rest=w-ins,fsa=Math.min(I.fsa26,rest);
+ return {w,ins,fsa,cash:rest-fsa,left:I.fsa26-fsa};
+}
+function calc(I,key,majorOverride){
+ const t=I.tax/100,major=majorOverride==null?I.maj:majorOverride;
+ const med=medOOP(MED[key],claims(I,major));
+ const setup=key==='wife'||key==='opt2k'?'both':'delta';
+ const dd=daughter(I,setup,I.dSplit);
+ const basic=Math.min(I.dBasic,50)+.2*Math.max(0,I.dBasic-50);
+ const dent=dd.y1+basic;
+ const vis=30+I.gl*25+I.gl*Math.max(0,I.fr-220);
+ const premRaw=key==='wife'?I.wmed*12:key==='opt2k'?I.wden*12:0;
+ const prem=premRaw*(1-t);
+ const oop=med+dent+vis;
+ const isH=key==='opt2'||key==='opt2k';
+ const hsa=isH?4200:0;
+ const cap=isH?4800:3500;
+ const taxSave=t*Math.min(cap,Math.max(0,oop-hsa));
+ const opt=key==='wife'?12000*(1-t):0;
+ return {med,dent,vis,prem,hsa,taxSave,opt,net:prem+oop-hsa-taxSave-opt};
+}
+function breakEven(I,major){
+ const t=I.tax/100;
+ const best=Math.min(calc(I,'opt2',major).net,calc(I,'opt2k',major).net,calc(I,'opt1',major).net);
+ const stay0=calc(Object.assign({},I,{wmed:0}),'wife',major).net;
+ return (best-stay0)/(12*(1-t));
+}
+
+function bars(R){
+ const vals=ORDER.map(k=>R[k].net),lo=Math.min(0,...vals),hi=Math.max(1,...vals),span=hi-lo;
+ const z=(-lo/span)*100,best=ORDER.reduce((a,k)=>R[k].net<R[a].net?k:a,ORDER[0]);
+ $('bars').innerHTML=ORDER.map(k=>{
+  const v=R[k].net,w=Math.abs(v)/span*86,left=v<0?z-w:z;
+  const em=v<0?`left:calc(${left}% - 4px);transform:translate(-100%,-50%)`:`left:calc(${left+w}% + 8px)`;
+  return `<div class="bar"><div class="lb">${MED[k].n}${k===best?'<span class="best">Lowest</span>':''}<small>${MED[k].s}</small></div>
+  <div class="track">${lo<0?`<span class="zero" style="left:${z}%"></span>`:''}<i class="${v<0?'neg':''}" style="left:${left}%;width:${w}%;background:var(${MED[k].c})"></i><em style="${em}">${money(v)}</em></div></div>`}).join('');
+ return best;
+}
+function table(R){
+ const rows=[['Premiums you pay (after tax)','prem',1],["Medical out-of-pocket",'med',1],["Dental out-of-pocket, 2027",'dent',1],['Vision out-of-pocket','vis',1],['Husband’s Work HSA deposit','hsa',-1],['Tax saved via HSA or FSA','taxSave',-1],['Cash opt-out (after tax)','opt',-1]];
+ $('brk').innerHTML=`<thead><tr><th>2027</th>${ORDER.map(k=>`<th>${MED[k].n}</th>`).join('')}</tr></thead><tbody>`+
+  rows.map(([l,f,s])=>`<tr><td>${l}</td>${ORDER.map(k=>`<td>${R[k][f]?money(s*R[k][f]):'$0'}</td>`).join('')}</tr>`).join('')+
+  `<tr class="tot"><td>Net cost</td>${ORDER.map(k=>`<td>${money(R[k].net)}</td>`).join('')}</tr></tbody>`;
+}
+
+let curveData=[];
+function curve(I){
+ curveData=[];for(let x=0;x<=60000;x+=1000)curveData.push({x,v:ORDER.map(k=>calc(I,k,x).net)});
+ $('curveTbl').innerHTML=`<thead><tr><th>One person's bill</th>${ORDER.map(k=>`<th>${MED[k].n}</th>`).join('')}</tr></thead><tbody>`+
+  curveData.filter(d=>d.x%5000===0).map(d=>`<tr><td>${money(d.x)}</td>${d.v.map(v=>`<td>${money(v)}</td>`).join('')}</tr>`).join('')+'</tbody>';
+ draw();
+}
+const svg=$('chart'),tip=$('tip');let geo=null;
+function draw(){
+ if(!curveData.length)return;
+ const W=svg.clientWidth||600,H=340,m={l:64,r:16,t:16,b:40};
+ const all=curveData.flatMap(d=>d.v),lo=Math.min(0,...all),hi=Math.max(...all);
+ const step=niceStep((hi-lo)/5),y0=Math.floor(lo/step)*step,y1=Math.ceil(hi/step)*step;
+ const X=x=>m.l+(x/60000)*(W-m.l-m.r),Y=v=>m.t+(1-(v-y0)/(y1-y0))*(H-m.t-m.b);
+ geo={X,Y,m,W,H};
+ let g='';
+ for(let v=y0;v<=y1+1;v+=step)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="${v===0?1.5:1}"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--mut)">${money(v)}</text>`;
+ const xs=W<480?[0,20000,40000,60000]:[0,10000,20000,30000,40000,50000,60000];
+ for(const x of xs)g+=`<text x="${X(x)}" y="${H-m.b+20}" text-anchor="middle" font-size="12" fill="var(--mut)">${x?'$'+x/1000+'k':'$0'}</text>`;
+ g+=`<text x="${(m.l+W-m.r)/2}" y="${H-4}" text-anchor="middle" font-size="12" fill="var(--mut)">Size of one person's medical bill</text>`;
+ const I=read();
+ if(I.maj<=60000)g+=`<line x1="${X(I.maj)}" x2="${X(I.maj)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--acc)" stroke-dasharray="4 4"/><text x="${X(I.maj)+6}" y="${m.t+12}" font-size="12" fill="var(--acc)">your input</text>`;
+ ORDER.forEach((k,i)=>{g+=`<polyline fill="none" stroke="var(${MED[k].c})" stroke-width="2" stroke-linejoin="round" points="${curveData.map(d=>X(d.x)+','+Y(d.v[i])).join(' ')}"/>`});
+ g+=`<line id="hair" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink)" stroke-width="1" visibility="hidden"/>`;
+ ORDER.forEach((k,i)=>{g+=`<circle id="dot${i}" r="5" fill="var(${MED[k].c})" stroke="var(--card)" stroke-width="2" visibility="hidden"/>`});
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+}
+function niceStep(s){const p=10**Math.floor(Math.log10(Math.max(s,1))),n=s/p;return (n<=1?1:n<=2?2:n<=5?5:10)*p}
+function hover(e){
+ if(!geo)return;const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)*(geo.W/r.width);
+ const i=Math.max(0,Math.min(curveData.length-1,Math.round((px-geo.m.l)/(geo.W-geo.m.l-geo.m.r)*60)));
+ const d=curveData[i],x=geo.X(d.x);
+ const h=$('hair');h.setAttribute('x1',x);h.setAttribute('x2',x);h.setAttribute('visibility','visible');
+ d.v.forEach((v,j)=>{const c=$('dot'+j);c.setAttribute('cx',x);c.setAttribute('cy',geo.Y(v));c.setAttribute('visibility','visible')});
+ tip.replaceChildren();const hd=document.createElement('div');hd.textContent=`Bill of ${money(d.x)}`;tip.append(hd);
+ ORDER.map((k,j)=>[k,d.v[j]]).sort((a,b)=>a[1]-b[1]).forEach(([k,v])=>{const row=document.createElement('div'),key=document.createElement('span'),b=document.createElement('b');key.className='key';key.style.background=`var(${MED[k].c})`;b.textContent=money(v);row.append(key,b,document.createTextNode(' '+MED[k].n));tip.append(row)});
+ tip.style.display='block';const tw=tip.offsetWidth,sx=x*(r.width/geo.W);
+ tip.style.left=Math.min(Math.max(8,sx+16+(sx+16+tw>r.width?-tw-32:0)),r.width-tw)+'px';tip.style.top='24px';
+}
+function unhover(){tip.style.display='none';for(const id of['hair','dot0','dot1','dot2','dot3']){const e=$(id);if(e)e.setAttribute('visibility','hidden')}}
+svg.addEventListener('pointermove',hover);svg.addEventListener('pointerleave',unhover);
+const chartObs=new ResizeObserver(draw);chartObs.observe(svg);
+$('leg').innerHTML=ORDER.map(k=>`<span><span class="key" style="background:var(${MED[k].c})"></span>${MED[k].n}</span>`).join('');
+
+function dental(I){
+ const opts=[['delta',false,'Husband’s Work Delta only'],['cigna',false,'Wife’s Work Cigna only'],['both',false,'Both: Delta + Wife’s Work'],['delta',true,'Husband’s Work Delta only, split 2 yrs'],['cigna',true,'Wife’s Work Cigna only, split 2 yrs'],['both',true,'Both, split 2 yrs']];
+ const vals=opts.map(([s,sp])=>daughter(I,s,sp).total),mx=Math.max(1,...vals);
+ $('dbars').innerHTML=opts.map(([s,sp,l],i)=>`<div class="dbar${s===I.dSetup&&sp===I.dSplit?' sel':''}"><span>${l}</span><div class="t"><i style="width:${vals[i]/mx*100}%"></i><em>${money(vals[i])}</em></div></div>`).join('');
+ const d=daughter(I,I.dSetup,I.dSplit);
+ $('dTbl').innerHTML=`<tbody><tr><td>Billed for the treatment</td><td>${money(d.C)}</td></tr><tr><td>Insurance pays</td><td>${money(d.paid)}</td></tr><tr><td>Your share in 2027</td><td>${money(d.y1)}</td></tr>${I.dSplit?`<tr><td>Your share in 2028</td><td>${money(d.y2)}</td></tr>`:''}<tr class="tot"><td>Your share, total</td><td>${money(d.total)}</td></tr></tbody>`;
+ const h=head26(I);
+ $('h26').innerHTML=`<tbody><tr><td>Work finished in 2026</td><td>${money(h.w)}</td></tr><tr><td>2026 dental benefit pays</td><td>${money(h.ins)}</td></tr><tr><td>Paid from Wife’s Work 2026 FSA</td><td>${money(h.fsa)}</td></tr><tr><td>Paid with after-tax money</td><td>${money(h.cash)}</td></tr><tr class="tot"><td>2027 crown bill drops to</td><td>${money(Math.max(0,I.dCrown-I.d26))}</td></tr></tbody>`;
+ $('h26n').textContent=(h.w?'':"Enter the care the dentist will perform and date before December 31 under \"2026 head start\" above. Prepaying, or paying for lab work on crowns seated in 2027, doesn't count: the FSA and the dental plans both use the day Daughter receives the care. ")+(h.left>0?`Wife’s Work 2026 FSA still has ${money(h.left)} to spend by December 31 on other 2026 costs (glasses, contacts, prescriptions, unclaimed 2026 bills). Otherwise it may be forfeited, and any carryover into a regular 2027 FSA would block your HSA.`:h.w?'Every 2026 dollar comes straight off what you owe in 2027, because Delta still pays its full $2,000 on the rest.':'');
+ return d;
+}
+
+function medTable(){
+ const rows=[['Your premium (family)','$0','$0','$1,047.90/mo ($523.95 a paycheck)'],['Husband’s Work HSA deposit','None','$4,200/yr ($175 a check)','None'],['Deductible, person / family','$500 / $1,000','$4,000 / $8,000','$1,000 / $3,000'],['Out-of-pocket max, person / family','$4,000 / $8,000','$4,000 / $8,000','$3,000 / $9,000'],['Coinsurance after deductible','20%','0%','20%'],['Doctor visit','$25','Full price until deductible','$25'],['Specialist or therapy visit','$75','Full price until deductible','$50'],['Virtual primary care','Free','Full price until deductible','$25 (MDLIVE)'],['Urgent care','$50','Full price until deductible','$50'],['Emergency room','20% after deductible','Full price until deductible','$350'],['Generic / brand prescriptions','$10 / $35','Full price until deductible','$10 / $30'],['Preventive care','Free','Free','Free'],['Network','Cigna Open Access Plus','Cigna Open Access Plus','Cigna Open Access Plus']];
+ const den=[['Dental: yearly maximum','$2,000 (checkups don\u2019t count)','$2,000 (checkups count)'],['Dental: deductible','$50 / $150 family','$50 / $150 family'],['Checkups and cleanings','0–10%','Free'],['Fillings, simple oral surgery','20%','20%'],['Grafting, gum surgery','20%','50%'],['Root canals','20%','50%'],['Crowns, bridges, dentures','50%','50%'],['Implant surgery','<span class="yes">Covered, 50%</span>','<span class="no">Excluded</span>'],['Crown on an implant','<span class="yes">Covered, 50%</span>','<span class="yes">Covered, 50%</span> (once per 5 years)'],['Braces','Not covered','50%, $1,500 lifetime'],['Waiting periods','None','50% on major work for 12 months for late entrants and teeth missing before coverage'],['Your premium (family)','$0','$167.66/mo ($83.83 a paycheck)']];
+ const tb=(h,rs)=>`<div class="scroll wrap" style="margin-bottom:18px"><table class="stack"><thead><tr>${h.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ $('planTbls').innerHTML=tb(['Medical','Husband’s Work Option 1','Husband’s Work Option 2 (HSA)',"Wife’s Work (Cigna OAP)"],rows)+tb(['Dental','Husband’s Work Delta Dental PPO',"Wife’s Work (Cigna dental)"],den);
+}
+
+const PRE={
+ healthy:{pcp:4,spec:2,mh:0,urg:1,er:0,rxg:6,rxb:0,lab:300,maj:0},
+ busy:{pcp:8,spec:6,mh:12,urg:2,er:1,rxg:24,rxb:6,lab:1500,maj:0},
+ surgery:{pcp:5,spec:4,mh:0,urg:1,er:0,rxg:8,rxb:0,lab:800,maj:15000},
+ hospital:{pcp:6,spec:6,mh:0,urg:1,er:1,rxg:12,rxb:2,lab:2000,maj:45000},
+ worst:{pcp:12,spec:12,mh:20,urg:3,er:2,rxg:36,rxb:12,lab:6000,maj:150000}
+};
+function markPreset(){const I=read();for(const b of document.querySelectorAll('[data-p]')){const p=PRE[b.dataset.p];b.setAttribute('aria-pressed',String(Object.keys(p).every(k=>I[k]===p[k])))}}
+for(const b of document.querySelectorAll('[data-p]'))b.addEventListener('click',()=>{const p=PRE[b.dataset.p];for(const k in p)$(k).value=p[k];update()});
+
+function update(){
+ const I=read();
+ const R={};for(const k of ORDER)R[k]=calc(I,k);
+ const best=bars(R);table(R);curve(I);const d=dental(I);
+ const sorted=ORDER.slice().sort((a,b)=>R[a].net-R[b].net);
+ const gap=R[sorted[1]].net-R[best].net;
+ $('headline').textContent=`${MED[best].n} costs your family the least in 2027, by ${money(gap)}`;
+ const be=breakEven(I,I.maj),beW=breakEven(I,150000);
+ $('fBreak').textContent=be<=0?'Any':money(be)+'/mo';
+ $('fDent').textContent=money(d.total);
+ const beTxt=be<=0?"Switching to Husband’s Work wins even if her coverage were free.":`Staying on Wife’s Work plan wins only if her premium is under ${money(be)} a month. Hers is ${money(I.wmed)}.`;
+ $('sub').textContent=`${beTxt} If one of you has a $150,000 hospital bill, the break-even is ${beW<=0?'$0':money(beW)+' a month'}.`;
+ const t=I.tax/100;
+ const keepAt=(R.opt2.net-calc(Object.assign({},I,{wden:0}),'opt2k').net)/(12*(1-t));
+ $('keepAt2').textContent='about '+money(Math.max(0,keepAt));
+ const keepTxt=keepAt<=0?'':I.wden<keepAt
+  ?`Keeping your daughter on Wife’s Work dental as a second plan saves another ${money(R.opt2.net-R.opt2k.net)} at the ${money(I.wden)}/mo entered. It pays off as long as it costs under about ${money(keepAt)} a month.`
+  :`Keeping Wife’s Work dental only pays off under about ${money(keepAt)} a month, so at ${money(I.wden)}/mo skip it.`;
+ const sw=best==='wife'?(R.opt2.net<=R.opt1.net?'opt2':'opt1'):(best==='opt2k'?'opt2':best);
+ $('rec').textContent=best==='wife'
+  ?`With the premiums entered, staying on Wife’s Work medical plan and taking Husband’s Work’s $12,000 opt-out costs least. You'd come out ${money(R[sw].net-R.wife.net)} ahead this year. The break-even is ${money(be)}/mo this year and ${beW<=0?'$0':money(beW)+'/mo'} with a large hospital bill, so check her real premium against those numbers. If it's above them, switch to ${MED[sw].n}.`
+  :`Switch the family to ${MED[sw].n} and have Wife drop her Wife’s Work medical. It saves ${money(R.wife.net-R[best].net)} versus staying and stays cheapest when big bills come. ${keepTxt} Fund the HSA from your paycheck so the implant work is paid with pre-tax money (see "Cut taxes").`;
+ const hk=R.opt2k.net<R.opt2.net?'opt2k':'opt2',h=R[hk],oop=h.med+h.dent+h.vis,own=Math.min(4800,Math.max(0,oop-4200));
+ $('taxWho').textContent=`For ${MED[hk].n}, with your inputs. Husband’s Work deposits $4,200 first.`;
+ $('tOop').textContent=money(oop);$('tOwn').textContent=money(own);$('tSave').textContent=money(t*own);
+ const lp=Math.min(3500,h.dent+h.vis),need=Math.max(0,oop-4200-lp);
+ const lpTxt=`Have Wife elect the Wife’s Work Limited Purpose FSA at ${money(lp)}${lp<3500?" (your expected 2027 dental and vision, so nothing is forfeited)":''}.`;
+ $('taxNote').textContent=oop>12500?`That's ${money(oop-12500)} more than Husband’s HSA and Wife’s Work Limited Purpose FSA can hold, so the rest is after-tax.`:oop<=4200?"Husband’s Work’s deposit covers it all, so whatever you add can be invested.":need===0?`${lpTxt} With Husband’s Work’s deposit, that covers 2027, so all $4,800 you add stays in the HSA for 2028 work, pre-tax.`:`${lpTxt} With it paying dental first, only ${money(need)} of your own HSA money is needed for 2027. Put in the full $4,800 anyway: the extra ${money(4800-need)} stays in the HSA for 2028 work, all of it pre-tax.`;
+ markPreset();
+ try{localStorage.setItem(KEY,JSON.stringify(I))}catch(e){}
+}
+
+try{let s=JSON.parse(localStorage.getItem(KEY)||'null');if(!s){s=JSON.parse(localStorage.getItem('benefits-compare-2027-v2')||localStorage.getItem('benefits-compare-2027-v1')||'null');if(s){if(+s.dCrown===12000)s.dCrown=9000;delete s.wmed;delete s.wden;delete s.dSetup}const v3=JSON.parse(localStorage.getItem('benefits-compare-2027-v4')||localStorage.getItem('benefits-compare-2027-v3')||'null');if(v3){s=v3;delete s.wden;delete s.wmed}const v5=JSON.parse(localStorage.getItem('benefits-compare-2027-v5')||'null');if(v5)s=v5}if(s)for(const id of IDS){const e=$(id);if(e&&id in s){if(e.type==='checkbox')e.checked=!!s[id];else e.value=s[id]}}}catch(e){}
+medTable();
+const navA=[...document.querySelectorAll('nav.scroll a')];
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))},{rootMargin:'-80px 0px -60% 0px'});
+for(const sec of document.querySelectorAll('section[id]'))spy.observe(sec);
+document.addEventListener('input',update);document.addEventListener('change',update);
+update();
+addEventListener('claude:export',e=>{const I=read();e.detail.setRows('#brk',ORDER.map(k=>{const r=calc(I,k);return {Strategy:MED[k].n,'Net 2027 cost':money(r.net),Premiums:money(r.prem),Medical:money(r.med),Dental:money(r.dent),Vision:money(r.vis),'HSA deposit':money(r.hsa),'Tax saved':money(r.taxSave),'Opt-out cash':money(r.opt)}}))});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
